@@ -1,6 +1,6 @@
 ## 👋 Hi, I’m Jun
 - 👀 Interested in finding out the `why` and `how` of things
-- Enjoys 4-ball billiards!
+- Enjoys DJing and 4-ball billiards!
 
 ## 🏆 Awards 
 - Army Commendation Medal
